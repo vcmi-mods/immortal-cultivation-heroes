@@ -49,15 +49,20 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"effects" : {
-					"notActive" : {
-						"val" : 0,
-						"type" : "NOT_ACTIVE",
-						"subtype" : "paralyze",
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 1
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"val" : 0,
+								"type" : "NOT_ACTIVE",
+								"subtype" : "paralyze",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
 					}
 				}
 			},
@@ -78,9 +83,14 @@
 
 				"cost" : 11,
 				"power" : 40,
-				"effects" : {
-					"notActive" : {
-						"turns" : 2
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"turns" : 2
+							}
+						}
 					}
 				}
 			},
@@ -90,9 +100,14 @@
 				"cost" : 11,
 				"power" : 100,
 
-				"effects" : {
-					"notActive" : {
-						"turns" : 2
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"notActive" : {
+								"turns" : 2
+							}
+						}
 					}
 				}
 			}

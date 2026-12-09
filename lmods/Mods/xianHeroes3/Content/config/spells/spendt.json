@@ -35,44 +35,49 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"effects" : {
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : 50,
-						"limiters" : [
-							{
-								"type" : "CREATURE_TYPE_LIMITER",
-								"creature" : "crxyx",
-								"includeUpgrades" : false
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"damage" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : 50,
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "crxyx",
+										"includeUpgrades" : false
+									}
+								]
+							},
+							"attack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "attack",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : 50,
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "crxyx",
+										"includeUpgrades" : false
+									}
+								]
+							},
+							"speedReduce" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : 50,
+								"limiters" : [
+									{
+										"type" : "CREATURE_TYPE_LIMITER",
+										"creature" : "crxyx",
+										"includeUpgrades" : false
+									}
+								]
 							}
-						]
-					},
-					"attack" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "attack",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : 50,
-						"limiters" : [
-							{
-								"type" : "CREATURE_TYPE_LIMITER",
-								"creature" : "crxyx",
-								"includeUpgrades" : false
-							}
-						]
-					},
-					"speedReduce" : {
-						"type" : "STACKS_SPEED",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : 50,
-						"limiters" : [
-							{
-								"type" : "CREATURE_TYPE_LIMITER",
-								"creature" : "crxyx",
-								"includeUpgrades" : false
-							}
-						]
+						}
 					}
 				}
 			},

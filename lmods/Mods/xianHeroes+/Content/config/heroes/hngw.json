@@ -206,17 +206,35 @@
 				"phoenix" : {
 					"addInfo" : "phoenix",
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "fireElemental"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireElemental",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"phoenix2" : {
 					"addInfo" : "phoenix",
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "energyElemental"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "energyElemental",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"phoenix3" : {
 					"addInfo" : "phoenix",
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "firebird"
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "firebird",
+							"includeUpgrades" : false
+						}
+					]
 				},
 				"miss" : {
 					"type" : "SPELL_BEFORE_ATTACK",

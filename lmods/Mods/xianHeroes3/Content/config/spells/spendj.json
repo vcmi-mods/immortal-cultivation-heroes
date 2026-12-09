@@ -35,22 +35,27 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"effects" : {
-					"health" : {
-						"type" : "STACK_HEALTH",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -50
-					},
-					"defence" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "defence",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -50
-					},
-					"speedReduce" : {
-						"type" : "STACKS_SPEED",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -50
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"health" : {
+								"type" : "STACK_HEALTH",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -50
+							},
+							"defence" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -50
+							},
+							"speedReduce" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -50
+							}
+						}
 					}
 				}
 			},

@@ -41,68 +41,90 @@
 				"targetModifier" : {
 					"smart" : false
 				},
-				"effects" : {
-					"melee" : {
-						"type" : "GENERAL_DAMAGE_REDUCTION",
-						"subtype" : "damageTypeMelee",
-						"propagator" : "BATTLE_WIDE",
-						"duration" : "UNTIL_BEING_ATTACKED",
-						"limiters" : [
-							[
-								"noneOf",
-								[
-									"OPPOSITE_SIDE"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"val" : 0,
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"subtype" : "damageTypeMelee",
+								"propagator" : "BATTLE_WIDE",
+								"duration" : "UNTIL_BEING_ATTACKED",
+								"limiters" : [
+									[
+										"noneOf",
+										[
+											"OPPOSITE_SIDE"
+										]
+									]
 								]
-							]
-						]
-					},
-					"ranged" : {
-						"type" : "GENERAL_DAMAGE_REDUCTION",
-						"subtype" : "damageTypeRanged",
-						"propagator" : "BATTLE_WIDE",
-						"duration" : "UNTIL_BEING_ATTACKED",
-						"limiters" : [
-							[
-								"noneOf",
-								[
-									"OPPOSITE_SIDE"
+							},
+							"ranged" : {
+								"val" : 0,
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"subtype" : "damageTypeRanged",
+								"propagator" : "BATTLE_WIDE",
+								"duration" : "UNTIL_BEING_ATTACKED",
+								"limiters" : [
+									[
+										"noneOf",
+										[
+											"OPPOSITE_SIDE"
+										]
+									]
 								]
-							]
-						]
+							}
+						}
 					}
 				}
 			},
 			"none" : {},
 			"basic" : {
 				"description" : "The melee damage that creatures will receive next time is reduced by 40%, or the ranged damage is reduced by 80%.",
-				"effects" : {
-					"melee" : {
-						"val" : 100
-					},
-					"ranged" : {
-						"val" : 100
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"val" : 100
+							},
+							"ranged" : {
+								"val" : 100
+							}
+						}
 					}
 				}
 			},
 			"advanced" : {
 				"description" : "The melee damage that creatures will receive next time is reduced by 45%, or the ranged damage is reduced by 90%.",
-				"effects" : {
-					"melee" : {
-						"val" : 100
-					},
-					"ranged" : {
-						"val" : 100
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"val" : 100
+							},
+							"ranged" : {
+								"val" : 100
+							}
+						}
 					}
 				}
 			},
 			"expert" : {
 				"description" : "The melee damage that creatures will receive next time is reduced by 50%, or the ranged damage they receive is 1.",
-				"effects" : {
-					"melee" : {
-						"val" : 100
-					},
-					"ranged" : {
-						"val" : 100
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"melee" : {
+								"val" : 100
+							},
+							"ranged" : {
+								"val" : 100
+							}
+						}
 					}
 				}
 			}

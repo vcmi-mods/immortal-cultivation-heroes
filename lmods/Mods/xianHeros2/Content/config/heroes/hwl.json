@@ -58,12 +58,24 @@
 				},
 				"troglodyte2crwl2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "troglodyte",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "troglodyte",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "crwl2"
 				},
 				"infernalTroglodyte2crwl2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "infernalTroglodyte",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "infernalTroglodyte",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "crwl2"
 				},
 				"logistics" : {

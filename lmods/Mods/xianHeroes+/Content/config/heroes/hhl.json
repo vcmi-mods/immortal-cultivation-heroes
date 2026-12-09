@@ -81,37 +81,79 @@
 				},
 				"marksman" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "pikeman",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "pikeman",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "marksman"
 				},
 				"marksman2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "halberdier",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "halberdier",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "marksman"
 				},
 				"zealot" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "swordsman",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "swordsman",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "zealot"
 				},
 				"zealot2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "crusader",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "crusader",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "zealot"
 				},
 				"archangel" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "champion",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "champion",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "archangel"
 				},
 				"archangel2" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "cavalier",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "cavalier",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "archangel"
 				},
 				"archangel3" : {
 					"type" : "SPECIAL_UPGRADE",
-					"subtype" : "angel",
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "angel",
+							"includeUpgrades" : false
+						}
+					],
 					"addInfo" : "archangel"
 				},
 				"attack" : {

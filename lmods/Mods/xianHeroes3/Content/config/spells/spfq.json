@@ -38,68 +38,90 @@
 				"targetModifier" : {
 					"smart" : false
 				},
-				"effects" : {
-					"attack" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "attack",
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "UNTIL_ATTACK",
-						"limiters" : [
-							[
-								"noneOf",
-								[
-									"OPPOSITE_SIDE"
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attack" : {
+								"val" : 0,
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "attack",
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "UNTIL_ATTACK",
+								"limiters" : [
+									[
+										"noneOf",
+										[
+											"OPPOSITE_SIDE"
+										]
+									]
 								]
-							]
-						]
-					},
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"valueType" : "PERCENT_TO_BASE",
-						"duration" : "UNTIL_ATTACK",
-						"limiters" : [
-							[
-								"noneOf",
-								[
-									"OPPOSITE_SIDE"
+							},
+							"damage" : {
+								"val" : 0,
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"valueType" : "PERCENT_TO_BASE",
+								"duration" : "UNTIL_ATTACK",
+								"limiters" : [
+									[
+										"noneOf",
+										[
+											"OPPOSITE_SIDE"
+										]
+									]
 								]
-							]
-						]
+							}
+						}
 					}
 				}
 			},
 			"none" : {},
 			"basic" : {
 				"description" : "Creatures will have their attack power and damage value increased by 80%.",
-				"effects" : {
-					"attack" : {
-						"val" : 80
-					},
-					"damage" : {
-						"val" : 80
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attack" : {
+								"val" : 80
+							},
+							"damage" : {
+								"val" : 80
+							}
+						}
 					}
 				}
 			},
 			"advanced" : {
 				"description" : "Creatures will have their attack power and damage value increased by 80%.",
-				"effects" : {
-					"attack" : {
-						"val" : 80
-					},
-					"damage" : {
-						"val" : 80
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attack" : {
+								"val" : 80
+							},
+							"damage" : {
+								"val" : 80
+							}
+						}
 					}
 				}
 			},
 			"expert" : {
 				"description" : "Creatures will have their attack power and damage value increased by 80%.",
-				"effects" : {
-					"attack" : {
-						"val" : 80
-					},
-					"damage" : {
-						"val" : 80
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attack" : {
+								"val" : 80
+							},
+							"damage" : {
+								"val" : 80
+							}
+						}
 					}
 				}
 			}

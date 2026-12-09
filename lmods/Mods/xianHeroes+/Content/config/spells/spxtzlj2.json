@@ -32,62 +32,67 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"effects" : {
-					"damage" : {
-						"type" : "CREATURE_DAMAGE",
-						"subtype" : "creatureDamageBoth",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -15,
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 3
-					},
-					"attack" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "attack",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -15,
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 3
-					},
-					"health" : {
-						"type" : "STACK_HEALTH",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -15,
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 3
-					},
-					"defence" : {
-						"type" : "PRIMARY_SKILL",
-						"subtype" : "defence",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -15,
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 3
-					},
-					"speedReduce" : {
-						"type" : "STACKS_SPEED",
-						"valueType" : "PERCENT_TO_BASE",
-						"val" : -15,
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 3
-					},
-					"bindEffect" : {
-						"val" : 0,
-						"type" : "BIND_EFFECT",
-						"duration" : [
-							"N_TURNS"
-						],
-						"turns" : 3
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"damage" : {
+								"type" : "CREATURE_DAMAGE",
+								"subtype" : "creatureDamageBoth",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -15,
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							},
+							"attack" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "attack",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -15,
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							},
+							"health" : {
+								"type" : "STACK_HEALTH",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -15,
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							},
+							"defence" : {
+								"type" : "PRIMARY_SKILL",
+								"subtype" : "defence",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -15,
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							},
+							"speedReduce" : {
+								"type" : "STACKS_SPEED",
+								"valueType" : "PERCENT_TO_BASE",
+								"val" : -15,
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							},
+							"bindEffect" : {
+								"val" : 0,
+								"type" : "BIND_EFFECT",
+								"duration" : [
+									"N_TURNS"
+								],
+								"turns" : 3
+							}
+						}
 					}
 				}
 			},
