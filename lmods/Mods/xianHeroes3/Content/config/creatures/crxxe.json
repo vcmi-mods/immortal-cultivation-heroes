@@ -61,8 +61,10 @@
 				"val" : 60
 			},
 			"fireShield" : {
-				"type" : "FIRE_SHIELD",
-				"val" : 30
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 30,
+				"subtype" : "fireShield",
+				"addInfo" : {}
 			},
 			"canFly" : {
 				"type" : "FLYING",

@@ -73,8 +73,12 @@
 				"val" : 1
 			},
 			"rebirth" : {
-				"type" : "REBIRTH",
-				"val" : 100
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 100,
+				"subtype" : "rebirth",
+				"addInfo" : {
+					"guaranteed" : false
+				}
 			},
 			"canCast" : {
 				"type" : "SPELLCASTER",

@@ -49,8 +49,12 @@
 		"specialty" : {
 			"bonuses" : {
 				"rebirth" : {
-					"type" : "REBIRTH",
-					"val" : 50
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"val" : 50,
+					"subtype" : "rebirth",
+					"addInfo" : {
+						"guaranteed" : false
+					}
 				},
 				"castsAmount" : {
 					"type" : "CASTS",

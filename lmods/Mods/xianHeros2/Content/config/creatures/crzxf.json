@@ -77,9 +77,13 @@
 		},
 		"abilities" : {
 			"bloodlust" : {
-				"type" : "ENCHANTED",
-				"subtype" : "bloodlust",
-				"val" : 2
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 2,
+				"addInfo" : {
+					"spell" : "bloodlust",
+					"massive" : false
+				}
 			},
 			"doubleAttack" : {
 				"type" : "FEROCITY",

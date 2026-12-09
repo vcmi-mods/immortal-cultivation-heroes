@@ -34,14 +34,18 @@
 			},
 			"curse" : {
 				//敌方永久处于恶咒缠身状态
-				"type" : "ENCHANTED",
-				"subtype" : "curse",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 2,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
 				"limiters" : [
 					"OPPOSITE_SIDE"
-				]
+				],
+				"addInfo" : {
+					"spell" : "curse",
+					"massive" : false
+				}
 			},
 			"2hexAttack" : {
 				//吐息攻击

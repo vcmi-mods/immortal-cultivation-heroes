@@ -9,7 +9,9 @@
 		"base" : {
 			"effects" : {
 				"main" : {
-					"type" : "LIFE_DRAIN"
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "lifeDrain",
+					"addInfo" : {}
 				}
 			}
 		},

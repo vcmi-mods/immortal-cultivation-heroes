@@ -30,7 +30,7 @@
 				"effects" : {
 					"initiativeFlat" : {
 						"val" : 999999,
-						"valueType" : "INDEPENDENT_MAX",
+						"valueType" : "AT_LEAST",
 						"type" : "STACKS_SPEED",
 						"duration" : "STACK_GETS_TURN"
 					}

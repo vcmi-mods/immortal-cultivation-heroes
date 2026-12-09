@@ -88,8 +88,10 @@
 				"val" : 100
 			},
 			"drainsLife" : {
-				"type" : "LIFE_DRAIN",
-				"val" : 20
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 20,
+				"subtype" : "lifeDrain",
+				"addInfo" : {}
 			},
 			"bindattack" : {
 				"type" : "SPELL_AFTER_ATTACK",

@@ -50,9 +50,14 @@
 		},
 		"abilities" : {
 			"disease" : {
-				"type" : "ACID_BREATH",
-				"val" : 50,
-				"addInfo" : 50
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "acidBreathDamage",
+				"val" : 50
+			},
+			"diseaseDamage" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "acidBreathDamage",
+				"val" : 50
 			},
 			"castsAmount" : {
 				"type" : "CASTS",

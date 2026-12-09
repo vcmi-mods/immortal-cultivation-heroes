@@ -14,9 +14,13 @@
 			},
 			"bless" : {
 				//永久处于圣灵佑佐状态
-				"type" : "ENCHANTED",
-				"subtype" : "bless",
-				"val" : 2
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 2,
+				"addInfo" : {
+					"spell" : "bless",
+					"massive" : false
+				}
 			},
 			"receptive" : {
 				//接纳增益魔法
@@ -104,7 +108,7 @@
 				//大地图飞行移动
 				"type" : "FLYING_MOVEMENT",
 				"val" : 0,
-				"valueType" : "INDEPENDENT_MIN"
+				"valueType" : "AT_MOST"
 			},
 			"flying" : {
 				//飞行
@@ -112,9 +116,13 @@
 			},
 			"haste" : {
 				//永久处于攻击加速状态
-				"type" : "ENCHANTED",
-				"subtype" : "haste",
-				"val" : 2
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 2,
+				"addInfo" : {
+					"spell" : "haste",
+					"massive" : false
+				}
 			},
 			"roughTerrain" : {
 				//恶路减免100点
@@ -148,14 +156,18 @@
 			},
 			"curse" : {
 				//敌方永久处于恶咒缠身状态
-				"type" : "ENCHANTED",
-				"subtype" : "curse",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 2,
 				"propagator" : "BATTLE_WIDE",
 				"propagationUpdater" : "BONUS_OWNER_UPDATER",
 				"limiters" : [
 					"OPPOSITE_SIDE"
-				]
+				],
+				"addInfo" : {
+					"spell" : "curse",
+					"massive" : false
+				}
 			},
 			"2hexAttack" : {
 				//吐息攻击

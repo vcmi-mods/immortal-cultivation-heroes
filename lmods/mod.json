@@ -13,7 +13,7 @@
 		]
 	},
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"skills" : [
 		"config/skills/allschools2.json",

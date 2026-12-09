@@ -40,7 +40,7 @@
 				//大地图飞行移动
 				"type" : "FLYING_MOVEMENT",
 				"val" : 0,
-				"valueType" : "INDEPENDENT_MIN"
+				"valueType" : "AT_MOST"
 			},
 			"roughTerrain" : {
 				//恶路减免100点
@@ -53,9 +53,13 @@
 			},
 			"haste" : {
 				//永久处于攻击加速状态
-				"type" : "ENCHANTED",
-				"subtype" : "haste",
-				"val" : 2
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 2,
+				"addInfo" : {
+					"spell" : "haste",
+					"massive" : false
+				}
 			},
 			"jousting" : {
 				//冲锋攻击8%

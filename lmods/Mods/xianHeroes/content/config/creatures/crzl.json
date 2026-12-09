@@ -41,8 +41,10 @@
 				"val" : 30
 			},
 			"lifedrain" : {
-				"type" : "LIFE_DRAIN",
-				"val" : 30
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"val" : 30,
+				"subtype" : "lifeDrain",
+				"addInfo" : {}
 			},
 			"FLYING_ARMY" : {
 				"type" : "FLYING",

@@ -53,10 +53,13 @@
 				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
 			"destructionKill" : {
-				"type" : "DESTRUCTION",
-				"subtype" : "destructionKillAmount",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "destruction",
 				"val" : 50,
-				"addInfo" : 1
+				"addInfo" : {
+					"killBy" : "count",
+					"amount" : 1
+				}
 			},
 			"dragon" : {
 				"type" : "DRAGON_NATURE"

@@ -34,9 +34,13 @@
 			},
 			"bless" : {
 				//永久处于圣灵佑佐状态
-				"type" : "ENCHANTED",
-				"subtype" : "bless",
-				"val" : 2
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 2,
+				"addInfo" : {
+					"spell" : "bless",
+					"massive" : false
+				}
 			},
 			"receptive" : {
 				//接纳增益魔法

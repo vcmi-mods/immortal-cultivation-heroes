@@ -149,15 +149,21 @@
 					"val" : 10
 				},
 				"decimation" : {
-					"type" : "DESTRUCTION",
-					"subtype" : "destructionKillPercentage",
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "destruction",
 					"val" : 5,
-					"addInfo" : 10
+					"addInfo" : {
+						"killBy" : "percentage",
+						"amount" : 10
+					}
 				},
 				"deathStare" : {
-					"type" : "DEATH_STARE",
-					"subtype" : "deathStareGorgon",
-					"val" : 5
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"val" : 5,
+					"addInfo" : {
+						"situation" : "melee"
+					}
 				},
 				"morale" : {
 					"type" : "MORALE",
@@ -169,13 +175,20 @@
 					"val" : 1
 				},
 				"drainsLife" : {
-					"type" : "LIFE_DRAIN",
-					"val" : 10
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"val" : 10,
+					"subtype" : "lifeDrain",
+					"addInfo" : {}
 				},
 				"acidbreath" : {
-					"type" : "ACID_BREATH",
-					"val" : 50,
-					"addInfo" : 5
+					"type" : "SPELL_AFTER_ATTACK",
+					"subtype" : "acidBreathDamage",
+					"val" : 5
+				},
+				"acidbreathDamage" : {
+					"type" : "SPECIFIC_SPELL_POWER",
+					"subtype" : "acidBreathDamage",
+					"val" : 50
 				},
 				"age" : {
 					"type" : "SPELL_AFTER_ATTACK",

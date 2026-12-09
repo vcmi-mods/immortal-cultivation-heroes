@@ -50,9 +50,13 @@
 		},
 		"abilities" : {
 			"enchanted" : {
-				"type" : "ENCHANTED",
-				"subtype" : "prayer",
-				"val" : 2
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"val" : 2,
+				"addInfo" : {
+					"spell" : "prayer",
+					"massive" : false
+				}
 			},
 			"airMagic" : {
 				"type" : "SPELL_DAMAGE",

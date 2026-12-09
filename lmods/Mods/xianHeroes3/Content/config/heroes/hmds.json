@@ -54,14 +54,20 @@
 		"specialty" : {
 			"bonuses" : {
 				"deathstare" : {
-					"type" : "DEATH_STARE",
-					"subtype" : "deathStareGorgon",
-					"val" : 5
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"val" : 5,
+					"addInfo" : {
+						"situation" : "melee"
+					}
 				},
 				"deathstare2" : {
-					"type" : "DEATH_STARE",
-					"subtype" : "deathStareRangePenalty",
-					"val" : 5
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "deathStare",
+					"val" : 5,
+					"addInfo" : {
+						"situation" : "rangedDistancePenalty"
+					}
 				},
 				"threeHeads" : {
 					"type" : "THREE_HEADED_ATTACK"
