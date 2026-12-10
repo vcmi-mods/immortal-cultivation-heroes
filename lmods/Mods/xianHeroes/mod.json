@@ -9,7 +9,7 @@
 		"min" : "1.6.0"
 	},
 	"conflicts" : [
-		"immortal-cultivation-heroes.xianHeroes+"
+		"immortal-cultivation-heroes.xianHeroes-plus"
 	],
 	"changelog" : {
 		"1.0.0" : [

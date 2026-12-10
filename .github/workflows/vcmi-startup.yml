@@ -45,7 +45,7 @@ jobs:
               key = ".".join(x.lower() for x in parts if x.lower() != "mods")
               settings[key] = True
           settings["xianheroes"] = not extended
-          settings["xianheroes+"] = extended
+          settings["xianheroes-plus"] = extended
           preset = {
               "activePreset": "default",
               "presets": {"default": {
@@ -61,4 +61,13 @@ jobs:
           vcmiserver --dummy-run > startup.log 2> error.log
           cat startup.log error.log
           grep -i 'Loading mod: OK (immortal-cultivation-heroes)' startup.log
+          grep -F 'All game content loaded' startup.log
+          grep -Fi 'Loading mod: OK (immortal-cultivation-heroes.lartifacts.l-artifacts-plus)' startup.log
+          if [ "${{ matrix.heroes }}" = extended ]; then
+            grep -Fi 'Loading mod: OK (immortal-cultivation-heroes.xianheroes-plus)' startup.log
+            if grep -Fi 'Loading mod: OK (immortal-cultivation-heroes.xianheroes)' startup.log; then exit 1; fi
+          else
+            grep -Fi 'Loading mod: OK (immortal-cultivation-heroes.xianheroes)' startup.log
+            if grep -Fi 'Loading mod: OK (immortal-cultivation-heroes.xianheroes-plus)' startup.log; then exit 1; fi
+          fi
           test ! -s error.log
