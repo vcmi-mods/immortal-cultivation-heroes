@@ -39,6 +39,9 @@
 					"smart" : true
 				},
 				"battleEffects" : {
+					"directDamage" : {
+						"type" : "core:damage"
+					},
 					"timed" : {
 						"type" : "core:timed",
 						"bonus" : {
@@ -117,7 +120,6 @@
 		},
 		"counters" : {},
 		"flags" : {
-			"offensive" : true,
 			"damage" : true,
 			"negative" : true,
 			"special" : true
